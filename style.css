@@ -1,0 +1,386 @@
+/* --- Reset & Global Styles --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    color: #333;
+    line-height: 1.6;
+    background-color: #fcfcfc;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+    transition: all 0.3s ease;
+}
+
+ul {
+    list-style: none;
+}
+
+section {
+    padding: 80px 0;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 2.5rem;
+    color: #cc0000; /* Merah dari logo */
+    margin-bottom: 50px;
+    font-weight: 700;
+}
+
+/* --- Buttons --- */
+.btn {
+    display: inline-block;
+    padding: 12px 24px;
+    border-radius: 5px;
+    font-weight: 600;
+    font-size: 1rem;
+}
+
+.btn-primary {
+    background-color: #cc0000;
+    color: #fff;
+}
+
+.btn-primary:hover {
+    background-color: #aa0000;
+}
+
+.btn-secondary {
+    background-color: transparent;
+    border: 2px solid #cc0000;
+    color: #cc0000;
+}
+
+.btn-secondary:hover {
+    background-color: rgba(204, 0, 0, 0.05);
+}
+
+/* --- Header & Nav --- */
+header {
+    background-color: rgba(255, 255, 255, 0.95);
+    padding: 15px 0;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+}
+
+header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo-wrapper {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.site-logo {
+    height: 60px; /* Ukuran logo di header */
+}
+
+.logo-text h1 {
+    font-size: 1.6rem;
+    font-weight: 700;
+    color: #cc0000;
+    margin-bottom: -5px;
+}
+
+.logo-text p {
+    font-size: 0.8rem;
+    color: #777;
+}
+
+nav ul {
+    display: flex;
+    gap: 25px;
+}
+
+nav a {
+    font-weight: 400;
+}
+
+nav a:hover {
+    color: #cc0000;
+}
+
+.menu-toggle {
+    display: none;
+    cursor: pointer;
+}
+
+.bar {
+    display: block;
+    width: 25px;
+    height: 3px;
+    margin: 5px auto;
+    transition: all 0.3s ease-in-out;
+    background-color: #cc0000;
+}
+
+/* --- Hero Section --- */
+.hero-section {
+    background-image: linear-gradient(rgba(20, 20, 20, 0.7), rgba(0, 0, 0, 0.8)), url('https://images.unsplash.com/photo-1517694712202-14dd9538aa97?q=80&w=1600&auto=format&fit=crop');
+    background-size: cover;
+    background-position: center;
+    color: #fff;
+    padding: 180px 0 100px;
+    margin-top: -90px;
+}
+
+.hero-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.hero-content {
+    flex: 1;
+    padding-right: 50px;
+}
+
+.hero-content h2 {
+    font-size: 3rem;
+    line-height: 1.2;
+    margin-bottom: 20px;
+    font-weight: 700;
+}
+
+.hero-content p {
+    font-size: 1.1rem;
+    margin-bottom: 40px;
+    color: #eee;
+}
+
+.hero-btns {
+    display: flex;
+    gap: 20px;
+}
+
+.hero-image {
+    flex: 0 0 40%;
+    display: flex;
+    justify-content: center;
+}
+
+.hero-image img {
+    max-width: 100%;
+    height: auto;
+    max-height: 350px;
+    animation: float 4s ease-in-out infinite;
+}
+
+@keyframes float {
+    0% { transform: translateY(0); }
+    50% { transform: translateY(-15px); }
+    100% { transform: translateY(0); }
+}
+
+/* --- About Section --- */
+.about-content {
+    display: flex;
+    gap: 30px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.about-card {
+    background-color: #fff;
+    padding: 40px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+    text-align: center;
+    flex: 1;
+    min-width: 300px;
+    max-width: 360px;
+}
+
+.about-card .icon {
+    font-size: 3rem;
+    margin-bottom: 20px;
+}
+
+.about-card h3 {
+    font-size: 1.4rem;
+    color: #333;
+    margin-bottom: 15px;
+}
+
+.about-card p {
+    color: #777;
+    font-size: 0.95rem;
+}
+
+/* --- Proker Section --- */
+.proker-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+}
+
+.proker-item {
+    background-color: #fff;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.08);
+}
+
+.proker-item img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.proker-item h4 {
+    padding: 15px 20px 5px;
+    font-size: 1.2rem;
+    color: #333;
+}
+
+.proker-item p {
+    padding: 0 20px 20px;
+    color: #777;
+    font-size: 0.9rem;
+}
+
+/* --- Contact Section --- */
+.contact-wrapper {
+    display: flex;
+    gap: 50px;
+    background-color: #cc0000;
+    color: #fff;
+    padding: 60px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+.contact-info {
+    flex: 1;
+}
+
+.contact-info h3 {
+    font-size: 2rem;
+    margin-bottom: 20px;
+}
+
+.contact-info p {
+    color: #eee;
+    margin-bottom: 10px;
+}
+
+.contact-form {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.contact-form input,
+.contact-form textarea {
+    padding: 12px;
+    border-radius: 5px;
+    border: none;
+    background-color: rgba(255, 255, 255, 0.9);
+}
+
+.contact-form textarea {
+    height: 120px;
+    resize: none;
+}
+
+/* --- Footer --- */
+footer {
+    background-color: #333;
+    color: #bbb;
+    padding: 40px 0;
+    font-size: 0.9rem;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.footer-logo {
+    height: 40px;
+    opacity: 0.6;
+    margin-bottom: 10px;
+}
+
+.footer-socials {
+    display: flex;
+    gap: 20px;
+}
+
+.footer-socials a:hover {
+    color: #cc0000;
+}
+
+/* --- Media Queries (Responsiveness) --- */
+@media (max-width: 992px) {
+    .site-logo {
+        height: 50px;
+    }
+    .hero-content h2 {
+        font-size: 2.5rem;
+    }
+    .hero-image {
+        display: none;
+    }
+}
+
+@media (max-width: 768px) {
+    .section-title {
+        font-size: 2rem;
+    }
+    .about-content {
+        flex-direction: column;
+        align-items: center;
+    }
+    .about-card {
+        width: 100%;
+        max-width: 500px;
+    }
+    .contact-wrapper {
+        flex-direction: column;
+        padding: 40px 30px;
+    }
+    .menu-toggle {
+        display: block;
+    }
+    #nav-menu {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        background-color: #fff;
+        padding: 20px;
+        box-shadow: 0 5px 10px rgba(0,0,0,0.1);
+    }
+    #nav-menu.active {
+        display: block;
+    }
+    nav ul {
+        flex-direction: column;
+        align-items: center;
+    }
+}
